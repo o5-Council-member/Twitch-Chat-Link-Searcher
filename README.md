@@ -8,3 +8,5 @@
 ## Development Notice
 
 AI assistance was used during development to help inspect Twitch's page structure and identify the correct DOM elements needed to detect messages in the Community panel.
+
+All remaining code was written by hand.
